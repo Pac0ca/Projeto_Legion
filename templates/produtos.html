@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Produtos - Legion Suplements</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header>
+    <h1 class="logo">LEGION SUPLEMENTS</h1>
+    <h1>Produtos</h1>
+    <nav>
+        <a href="/">Início</a>
+        <a href="/produtos">Produtos</a>
+        <a href="/sobre">Sobre</a>
+        <a href="/contato">Contato</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Nossos Produtos</h2>
+
+    <div class="produtos-container">
+        {% for p in produtos %}
+            <div class="produto-card">
+                <img src="{{ p.img }}" alt="{{ p.nome }}">
+                <h3>{{ p.nome }}</h3>
+                <p class="preco">{{ p.preco }}</p>
+                <button>Adicionar ao Carrinho</button>
+            </div>
+        {% endfor %}
+    </div>
+</div>
+
+</body>
+</html>
